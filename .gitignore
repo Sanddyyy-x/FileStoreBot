@@ -10,3 +10,10 @@ __pycache__/
 
 # PyCharm settings
 .idea/
+
+# Pyrogram session files
+*.session
+*.session-journal
+
+# Local logs
+*.log
